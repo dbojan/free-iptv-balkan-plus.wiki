@@ -1,14 +1,127 @@
-main list. you have to reg on github to edit. 
+main list. you have to register on github to edit. 
 
-to paste from excel: 
+**to paste from excel to wiki: **
 
-in excel: select all, copy
-open notepad.
-in notepad: paste
-in notepad, select single tab, copy
-in notepad ctrl+f, paste tab, replace with |
+in excel: select all, copy\\
+open notepad.\\
+in notepad: paste\\
+in notepad, select single tab, copy\\
+in notepad ctrl+f, paste tab, replace with |\\
 
-in github wiki: select edit mode creole
-in github wiki: paste table with |
-(there are posssible other ways, too)
+in github wiki: select edit mode creole\\
+in github wiki: paste table with |\\
+(there are posssible other ways, too). http://www.wikicreole.org/wiki/Tables\\
+
+version 20221313-1
+
+
+**to create m3u file from excel:**
+
+
+in excel: select all, copy\\
+in notepad++, ctrl + p\\
+in notepad++, ctrl + h\\
+in notepad++, in search and replace window, set search mode to "Extended"\\
+in notepad++, set 'find what' to newline\\
+in notepad++, set 'replace with' to {{{  \r\n  }}} \\
+in notepad++, press 'replace all'\\
+
+in notepad++, set 'find what' to {{{  \t  }}}\\
+in notepad++, set 'replace with' to empty \\
+in notepad++, press 'replace all'\\
+save list as list.m3u
+
+
+
+
+|#EXTM3U x-tvg-url=""| space on the left|COUNTRY|space on the right|space left|TYPE|comma before name|NAME||comment|quality hash as delimiter||referrer|type|URL
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|NEWS|",|Al Jazeera Balkans|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://live-hls-web-ajb.getaj.net/AJB/index.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|MUS|",|B1 TV|newline#|NOT 24||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://wowza.bihnet.net:88/hls/b1-live.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|BIH RT HD|newline#||.q4|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://bhrtstream.bhtelecom.ba/bhrtportal_hd.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|BN TV|newline#||.q3|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://dns2.rtvbn.com:8080/live/index.m3u8
+|#EXTINF:-1| tvg-country="|ME|" | group-title="|DAY|",|CG TV 1|newline#||.q4|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://cdn3.bcdn.rs:1935/cg1/smil:cg1.smil/playlist.m3u8
+|#EXTINF:-1| tvg-country="|ME|" | group-title="|DAY|",|CG TV 2|newline#||.q4|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://cdn3.bcdn.rs:1935/cg2/smil:cg2.smil/playlist.m3u8
+|#EXTINF:-1| tvg-country="|ME|" | group-title="|DAY|",|CG TV 3|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://parlament.rtcg.me:1936/pr/smil:parlament.smil/playlist.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|MUS|",|CMC TV|newline#|AKA KLAPE I TAMBURE||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://stream.cmctv.hr:49998/cmc/live.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|DJAK TV|newline#|MADE BY KIDS||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://srv1.adriatelekom.com/DjakTV/index.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|EDU|",|EDU TV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://5aa64ca8b95b8.streamlock.net:4443/edutv/edutelevizija/playlist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|NEWS|",|EURONEWS SRB|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://d1ei8ofhgfmkac.cloudfront.net/app-19518-1306/ngrp:QoZfNjsg_all/chunklist_w1302619168_b6256000.m3u8
+|#EXTINF:-1| tvg-country="|SL|" | group-title="|MUS|",|GORENJSKA TV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://91.220.221.60/gtv_hls/gtv_03.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|HERCEG BOSNA|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://prd-hometv-live-open.spectar.tv/ERO_1_083/576p/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|HRT 1 HD|newline#|REFERER MANDATORY|.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://195.29.70.67/PLTV/88888888/224/3221226139/04.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|HRT 2 HD|newline#|REFERER MANDATORY|.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://195.29.70.67/PLTV/88888888/224/3221226140/04.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|HRT 3 HD|newline#|REFERER MANDATORY|.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://195.29.70.67/PLTV/88888888/224/3221226280/04.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|HRT 4 HD|newline#|REFERER MANDATORY|.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://195.29.70.67/PLTV/88888888/224/3221226281/index.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|MUS|",|Hrvatski Radio Karlovac|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://pool.alter-media.hr:1936/prvikarlovacki/prvikarlovacki/chunklist_w1038836451.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|idj tv HD|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|jadran tv|newline#|daily motion||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.dailymotion.com/video/x670ug8/live
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|K23 Subotica|newline#|daily motion||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://free.fullspeed.tv/iptv-query?streaming-ip=http://www.dailymotion.com/video/x1jztwz
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|karolina tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://peer.tdiradio.com/static/streaming-playlists/hls/f43b4b5e-7e2e-442d-85a0-4b38fd1c1be7/0.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|kurir tv HD|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://kurir-tv.haste-cdn.net/providus/live2805_hq/index.m3
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|m paracin|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://176.67.210.1/hls/kanalm.m3u8
+|#EXTINF:-1| tvg-country="|ME|" | group-title="|DAY|",|MNE|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|rtmp://rtcg2.videostreaming.rs/rtcg/rtcg.1.stream
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Moviesphere|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphere-roku.amagi.tv/hls/amagi_hls_data_lionsgate-moviesphere-roku-us/CDN/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Moviesphere (England)|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Moviesphere Free|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphere-samsung-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|MovieSphere HD|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphere-plex.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Moviesphere UK|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphereuk-rakuten.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS ELECTRO|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-a7/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS FLASHBACK|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-8/playlist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS JEKA|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-4/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS MOBA|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-2/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS MUZZIK|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-6/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS POPSTAR|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-3/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS RIVIERA|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-a5/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS RNR|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-1/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS SENSE|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-7/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS WWM|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-5/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS ZZ TV|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-a4/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|MTS ZZ4000|newline#|REFERER MANDATORY||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://muzzik-live.morescreens.com/mts-a6/chunklist.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|NEWS|",|N1 BIH|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|NEWS|",|N1 HRV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|NEWS|",|N1 SRB|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1srp&u=n1info&p=n1Sh4redSecre7iNf0
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|NEZAVISNA TV KAKANJ|newline#|TWITCH. https://www.twitch.tv/ntvickakanj||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://video-weaver.vie02.hls.ttvnw.net/v1/playlist/Co4FW1fv0Kv9JHl7vlK_b1gjLElJnIqVMulgPV2FSwMNFtZ52ySuVrldf1T_rSWvmBtayirTo0or5f78pjp8te1aUj1-dOeHdJUAyXj2_9polKuBWtAbpNjvT98XhRT8TBxqHaAnhfx3KHbDMcA8SGTJZwaCA7KXbeSkna-UiZlB83U7Ml2OsnAgPBRdS_AR02YZJW1A8KsYroMSLeM3kuoLNYniXVFzInIZRRJMscUzkXdMPjQsA0TFI6WrT_Qn9PyckeEaPddX0iDLLZ2BKzDNLZbZPqCc49vQfocBdHE1o7eUwkq20GvS0hjx0vUAAL1dXWRWxPYrogbBBQw9zp10HsvHj-XQLJkg6ZWNsoWO_OF-D8Ak0-ICcLhg22ftKna4FMMzE3uM9bhjVhEKHaGchK6jkQ5yW6lq1UvTg0DIeTo_mJBJaqPpAf6bpbCjEjZj_QKLrdgeDPGQN72lkcC9unakqavo7YZeQj5Cs1lxRyXc350TsN-F7qmwO2_-z7oX8_vpjx-r-4SnpgUCcToEIRHc2sqT9KAy8Vw4cwqfxpLV_FAN1kjxiO8zTWpJYrSUUXw2lKpfDPlxPTISeKg5VQzpJ0NtQuuBn-ejBJ-Cduqv14lyu5lhfWiE40wP5qk_q7YhI-0KUfqBPpWHb6ZkcmD38uFjs1elMEqyPutEVIijg5adj73d_peqgPRpxV27Gds3ejdMJbWkeeQfQjZ0QOql0NXSMDd8G7Etom355eakq4x3Olte5lDFUtzZP_Sfe5t9V0vMeLnqIrofZFf_lAPTKoC4z04f0bEGj6P4DmHiWIBz8XLlCgujMdFJfmccmgD-E-Dve6wu7M0kOm2I3fI7OVRstOZXC8-1ULqHGgzjnL8HN1tt3EG58qkgASoJZXUtd2VzdC0yMK4F.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|Pirot Pi tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://stream.pikanal.rs/pikanal/pgm.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|pruga tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://stream.pruga.rs:8443/live/pruga/index.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|radio s tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://sradio.ipradio.rs/sradio/radiostv/playlist.m3u8
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Rakuten Action Movies UK (720p)|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rakuten-actionmovies-1-eu.rakuten.wurl.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Rakuten Comedy Movies UK (720p)|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rakuten-comedymovies-1-eu.rakuten.wurl.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|RED TV|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://live.rednet.rs/providus/redtv_multi_hq/index.m3u8
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Roku Moviesphere|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://moviesphere-roku.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|RTL|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://d1cs5tlhj75jxe.cloudfront.net/rtl/playlist.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|RTL 2|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://d1um9c09e0t5ag.cloudfront.net/rtl2/playlist.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|KIDS|",|RTL KOCKICA|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://d1rzyyum8t0q1e.cloudfront.net/rtl-kockica/playlist.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|RTRS|newline#|geolocked|.q4|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://uzivo.rtrs.tv/tv/live/index.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|RTV NOVI PAZAR|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rtvnp.rs/hls/rtvnp.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|RTV USK|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://wslb.dobratv.net:8877/usk/tracks-v1a1/mono.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|rv valjevo plus|newline#|twitch||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.twitch.tv/tvvaljevoplus
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|sehara online|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://ip2.xxlservices.com:8081/seharaonline/live/chunks.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|MUS|",|sehara televizija|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://ip2.xxlservices.com:8081/seharatv/mpegts/mpeg.2ts
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|SLAVONSKA TV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://89.201.163.244:8080/hls/hdmi.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|sos kanal plus|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|Stara Pazova|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|rtmp://bk.ddstream.info:1935/mylive/rtvsp/rtvsp
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|STIRR Gravitas Movies (720p)|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://gravitas-movies.sinclair.wurl.com/manifest/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|studio b|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://91.148.117.134:1935/studiob/studiob.stream/playlist.m3u8
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|SUPERTV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://mirtv.club/live/mirtv/index.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|MUS|",|TDI RADIO TV|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://peer.tdiradio.com/static/streaming-playlists/hls/2dbc3630-2d41-4a02-ace8-da279e698b74/0.m3u8
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|KIDS|",|Toonami Aftermath East|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOV|",|Toonami Aftermath Movies (540p)|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://api.toonamiaftermath.com:3000/movies/playlist.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|KIDS|",|Toonami Aftermath West|newline#||.q5|newline|#EXTVLCOPT:http-user-agent=Android|newline|http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|trend tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://185.62.75.22:1935/trend/myStream/playlist.m3u8
+|#EXTINF:-1| tvg-country="|ME|" | group-title="|DAY|",|TV 7|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://5a1178b42cc03.streamlock.net/tehnikatv777/tehnikatv777/chunklist_w950220315.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|TV AS|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://best-str.nettv.cdn.united.cloud/stream?sp=partners&u=partners&p=yN93H7NTrMkx&stream=sp1400&adaptive=false&channel=channel1-srpaac&player=m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|tv kragujevac|newline#|twitch||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.twitch.tv/televizijakragujevac
+|#EXTINF:-1| tvg-country="|HR|" | group-title="|DAY|",|tv nova pula|newline#|daily motion||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.dailymotion.com/video/x694rtu
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|TV novi pazar|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rtvnp.rs/hls/rtvnp.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|TV PI PIROT|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://stream.pikanal.rs/pikanal/pgm.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|TV PIROT|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://5bc45691ca49f.streamlock.net/tvpirot/uzivo/chunklist_w1209443471.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|tv srpske dijaspore|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://live.tsd-tv.com/live/tsd.m3u8
+|#EXTINF:-1| tvg-country="|RS|" | group-title="|DAY|",|TV VALJEVO PLUS|newline#|TWITCH. https://www.twitch.tv/ntvickakanj||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://video-weaver.vie02.hls.ttvnw.net/v1/playlist/CpYFoxaWnaPpB96P3fQGGuhjc4di6hJ9FihVxO1Y9awLOldvz8r37pQ8W6d-MjRA1S8KgPhTKtUFoUdCQyw51U3ltXIWJKGrJFXaKw7W6ZbRUr0Hj_DF7ZVE_nN7SqKNqnbeAhouyUhSJ9NvRQd0rl4JAZPhsx8BARCmDaOglp53WfhTXfw8ahW-f8jISRtAcjwbyfMowa2EZcVJ_LTBy-PuT5DC2lzSQmXtwJI7y_Aa6BQPRAqE_Nvt_MZ-OPFgwZMnqVRdscXoXH8N1MhZUt6MJEX_kipAfIJz-w8GocfocxrJy1jLql7fsg7IAx_GvwRaWbLmGZfHrQt_aedPFdapFYEtWEWNwIVYrM6uU2fyO1XZ8tGUFXg67mygw-tucV_hhcOh5pU5PuQCj7B842h7NcG0eEzgXqMF1goiN2QGVTrt3RFtoHRpU6pZPwAI6ICbZ9omLc4oTiEVWfmNq9WyqPKA276-WumAvcHdzOGdXucU0bGEgB4CE4JYVOWjXJPumtVvXP64DljN5uNPJKUurNdhk75SH-hybIRZ_SPmpVnuVtmvNkecSNxJ7HDIlFcMsgCS02uGL3FuTEniKgC9rPkgN6Y6r2SvzmXPdmGzMMSN-VMOPOzwpYAAwyp9cKyxwmOwfI3skSyw2yEhWImKY6ItkEU3u0QhY1eGNfXrBtQiJ_LYyXRNK2hk4Hh6aJByESJ1kcRL3A1UQMt93mjJur6nX_UmVEXuQM38WRoYOAgsEKjNiioDOGQnDH2Eqgy9mawZvEVKIA4XSnGArrxAcbtNtRJMGOXJorPBv-oaoNBYL6RQrqYmLclSk7R-tP2h4618qNg0JXUA_e0lQYyokWERNJcvPSLPHri4N0BjK_WJTB8LwpEaDPb4Q4tE7yAROwS6VyABKglldS13ZXN0LTEwpAE.m3u8
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOVCLASSIC|",|TVS Classic Movies (480p)|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rpn1.bozztv.com/36bay2/gusa-tvsclassicmovies/index.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|GB|" | group-title="|MOVCLASSIC|",|TVS Nostalgia Movies (480p)|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://rpn1.bozztv.com/36bay2/gusa-tvsNostalgiaMovies/index.m3u8?checkedby:iptvcat.com
+|#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|tvslon extra|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://31.47.0.130:8082/
+|#EXTINF:-1| tvg-country="|SL|" | group-title="|MUS|",|veseljak tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://stream.veseljak.tv/hls/stream.m3u8
+|||||||||||||||
+
+
 
