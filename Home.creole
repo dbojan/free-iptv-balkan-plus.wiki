@@ -10,7 +10,7 @@ in notepad ctrl+f, paste tab, replace with |\\
 
 in github wiki: select edit mode 'Creole'\\
 in github wiki: paste table with |\\
-(there are posssible other ways, too). http://www.wikicreole.org/wiki/Tables\\
+(there are posssible other ways, too). http://www.wikicreole.org/wiki/Tables \\
 
 
 
