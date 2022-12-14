@@ -1,4 +1,4 @@
-main list. you have to register on github to edit. 
+
 
 **to paste from excel to wiki: **
 
@@ -31,7 +31,7 @@ in notepad++, set 'replace with' to empty \\
 in notepad++, press 'replace all'\\
 save list as list.m3u
 
-
+**main list**. you have to register on github to edit. 
 
 
 |#EXTM3U x-tvg-url=""| space on the left|COUNTRY|space on the right|space left|TYPE|comma before name|NAME||comment|quality hash as delimiter||referrer|type|URL
