@@ -16,12 +16,13 @@ in github wiki: paste table with |\\
 
 
 **to create m3u file from (excel) table:**\\
-short version: paste to notepad++, replace newline with {{{  \r\n}}}, replace tabs with nothing
+short version: paste to notepad++, replace 'newline' with {{{  \r\n}}}, replace tabs ({{{\t}}}) with nothing
 
 in excel: select all, copy\\
 in notepad++, ctrl + p\\
 in notepad++, ctrl + h\\
-in notepad++, in search and replace window, set search mode to "Extended"\\
+in notepad++, in search and replace window, set search mode to '**Extended**'\\
+in notepad++, in search and replace window, enable '**wrap around**'\\
 in notepad++, set 'find what' to newline\\
 in notepad++, set 'replace with' to {{{  \r\n  }}} \\
 in notepad++, press 'replace all'\\
@@ -29,7 +30,9 @@ in notepad++, press 'replace all'\\
 in notepad++, set 'find what' to {{{  \t  }}}\\
 in notepad++, set 'replace with' to empty \\
 in notepad++, press 'replace all'\\
-save list as list.m3u
+
+in notepad++, in menu select 'file', 'save as', select folder, and enter filename 'mylist.m3u'\\
+
 
 **main list**.\\ 
 you have to register on github to edit. \\
