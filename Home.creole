@@ -1,0 +1,14 @@
+main list. you have to reg on github to edit. 
+
+to paste from excel: 
+
+in excel: select all, copy
+open notepad.
+in notepad: paste
+in notepad, select single tab, copy
+in notepad ctrl+f, paste tab, replace with |
+
+in github wiki: select edit mode creole
+in github wiki: paste table with |
+(there are posssible other ways, too)
+
