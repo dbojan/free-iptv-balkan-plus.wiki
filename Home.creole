@@ -41,7 +41,7 @@ table format: {{{|column 1|column 2|column 3}}} no {{{|}}} needed at the end \\
 if you need to separate content **inside one cell** use **"."**  **DO NOT use "," ** inside the cell for random content.\\
 version 20221213-1\\
 
-|#EXTM3U x-tvg-url=""| space on the left|COUNTRY|space on the right|space left|TYPE|comma before name|NAME||comment|quality hash as delimiter||referrer|type|URL
+|#EXTM3U x-tvg-url=""|country open tag.space left|COUNTRY|close quotes.space right|group open tag.space left|TYPE|close tag and coma|NAME|nwline|comment|quality . as delimiter|nwline|user agent|nwline|URL
 |#EXTINF:-1| tvg-country="|BA|" | group-title="|NEWS|",|Al Jazeera Balkans|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://live-hls-web-ajb.getaj.net/AJB/index.m3u8
 |#EXTINF:-1| tvg-country="|BA|" | group-title="|MUS|",|B1 TV|newline#|NOT 24||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://wowza.bihnet.net:88/hls/b1-live.m3u8
 |#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|BIH RT HD|newline#||.q4|newline|#EXTVLCOPT:http-user-agent=Android|newline|https://bhrtstream.bhtelecom.ba/bhrtportal_hd.m3u8
@@ -129,6 +129,5 @@ version 20221213-1\\
 |#EXTINF:-1| tvg-country="|BA|" | group-title="|DAY|",|tvslon extra|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|http://31.47.0.130:8082/
 |#EXTINF:-1| tvg-country="|SL|" | group-title="|MUS|",|veseljak tv|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://stream.veseljak.tv/hls/stream.m3u8
 |||||||||||||||
-
 
 
