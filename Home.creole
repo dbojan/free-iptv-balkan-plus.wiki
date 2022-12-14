@@ -15,8 +15,7 @@ in github wiki: paste table with |\\
 version 20221313-1
 
 
-**to create m3u file from excel:**
-
+**to create m3u file from (excel) table:**
 
 in excel: select all, copy\\
 in notepad++, ctrl + p\\
