@@ -8,7 +8,7 @@ in notepad: paste\\
 in notepad, select single tab, copy\\
 in notepad ctrl+f, paste tab, replace with |\\
 
-in github wiki: select edit mode creole\\
+in github wiki: select edit mode 'Creole'\\
 in github wiki: paste table with |\\
 (there are posssible other ways, too). http://www.wikicreole.org/wiki/Tables\\
 
@@ -30,9 +30,12 @@ in notepad++, set 'replace with' to empty \\
 in notepad++, press 'replace all'\\
 save list as list.m3u
 
-**main list**. 
-you have to register on github to edit. 
-version 20221213-1
+**main list**.\\ 
+you have to register on github to edit. \\
+edit mode is set to Creole to easier paste from excel\\
+table format: {{{|column 1|column 2|column 3}}} no {{{|}}} needed at the end \\ 
+if you need to separate content **inside one cell** use **"."**  **DO NOT use "," ** inside the cell for random content.\\
+version 20221213-1\\
 
 |#EXTM3U x-tvg-url=""| space on the left|COUNTRY|space on the right|space left|TYPE|comma before name|NAME||comment|quality hash as delimiter||referrer|type|URL
 |#EXTINF:-1| tvg-country="|BA|" | group-title="|NEWS|",|Al Jazeera Balkans|newline#|||newline|#EXTVLCOPT:http-user-agent=Android|newline|https://live-hls-web-ajb.getaj.net/AJB/index.m3u8
